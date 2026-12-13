@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-12",
-  "headline": "Calgary's arts community gathers for the holidays as new grant deadlines approach",
+  "updated": "2026-12-13",
+  "headline": "Holiday cheer meets opportunity: fresh grant, residency and education leads for Alberta artists",
   "items": [
+    {
+      "type": "education",
+      "title": "AFA Summer School Project Funding for youth arts camps",
+      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists over at least five days. Check the official page for the next intake date.",
+      "region": "Alberta",
+      "date": "2026-12-13",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding"
+    },
     {
       "type": "grant",
       "title": "Canada Council Artistic Creation grants: apply by December 31",
