@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Superv | Field supervision for cleaning teams</title>
+<meta name="description" content="Superv is a mobile app for janitorial and facility teams: GPS check-in, area checklists, photo proof and offline mode, so managers know every area was cleaned.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0E1116;--text:#2B313B;--muted:#5B6472;--line:#E4E7EC;--soft:#F4F6F9;--white:#fff;
+  --blue:#1D4ED8;--blue-d:#1E3A8A;--blue-soft:#E8EEFF;
+  --green:#15803D;--green-soft:#DCFCE7;--amber:#B45309;--amber-soft:#FEF3C7;--red:#B91C1C;--red-soft:#FEE2E2;
+  --r:18px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-0.02em;color:var(--ink)}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:600;color:var(--muted)}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-weight:700;font-size:16px;padding:15px 26px;border-radius:12px;border:2px solid var(--blue);transition:background .15s}
+.btn:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.btn.sm{padding:10px 18px;font-size:14px}
+.btn.line{background:#fff;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--soft)}
+.hero{padding:72px 0 88px;background:linear-gradient(180deg,#F4F7FF 0%,#fff 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--blue);background:var(--blue-soft);padding:6px 14px;border-radius:99px;margin-bottom:22px}
+h1{font-size:clamp(38px,5vw,58px);line-height:1.05;letter-spacing:-0.035em;color:var(--ink);font-weight:800;margin-bottom:20px}
+h1 span{color:var(--blue)}
+.lead{font-size:19px;color:var(--text);max-width:520px;margin-bottom:30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.checks{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-size:14px;font-weight:600;color:var(--ink)}
+.checks span::before{content:'✓';color:var(--green);font-weight:800;margin-right:6px}
+.phones{position:relative;height:560px}
+.phone{position:absolute;width:268px;background:var(--ink);border-radius:38px;padding:10px;box-shadow:0 30px 60px rgba(14,17,22,0.22)}
+.phone.p1{left:0;top:0;z-index:2}
+.phone.p2{right:0;top:70px;transform:rotate(3deg)}
+.scr{background:var(--soft);border-radius:29px;overflow:hidden;min-height:500px}
+.bar-top{background:#fff;padding:16px 16px 12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.bar-top b{font-size:15px;color:var(--ink)}
+.badge{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:4px 9px;border-radius:99px}
+.b-blue{background:var(--blue-soft);color:var(--blue)}
+.b-green{background:var(--green-soft);color:var(--green)}
+.b-amber{background:var(--amber-soft);color:var(--amber)}
+.b-gray{background:var(--line);color:var(--muted)}
+.pad{padding:12px}
+.me{display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;font-size:14px}
+.me b{display:block;font-size:13px;color:var(--ink)}
+.me small{font-size:11px;color:var(--green);font-weight:700}
+.prog{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.prog-h{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.meter{height:10px;border-radius:10px;background:var(--line);overflow:hidden}
+.meter div{height:100%;border-radius:10px}
+.room{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:11px 12px;margin-bottom:8px}
+.room-h{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--ink)}
+.room .meter{height:7px;margin-top:8px}
+.stats2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.st{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.st b{display:block;font-size:26px;font-weight:800;color:var(--ink);line-height:1}
+.st small{font-size:11px;color:var(--muted);font-weight:600}
+.emp{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.emp b{display:block;font-size:13px;color:var(--ink)}
+.emp small{font-size:11px;color:var(--muted)}
+section{padding:96px 0}
+.kicker{font-size:14px;font-weight:800;color:var(--blue);margin-bottom:10px}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-0.03em;color:var(--ink);font-weight:800;margin-bottom:14px}
+.sub{font-size:18px;max-width:640px;color:var(--text)}
+.center{text-align:center}.center .sub{margin:0 auto}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;text-align:left}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:28px}
+.q{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:10px;line-height:1.35}
+.card p{font-size:15.5px}
+.card p b{color:var(--ink)}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:18px}
+.i1{background:var(--blue-soft)}.i2{background:var(--green-soft)}.i3{background:var(--amber-soft)}.i4{background:#EDE9FE}.i5{background:#E0F2FE}.i6{background:#DCFCE7}
+.card h3{font-size:19px;color:var(--ink);margin-bottom:8px;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;text-align:left}
+.step{border-top:4px solid var(--blue);background:#fff;border-radius:0 0 var(--r) var(--r);padding:28px;border-left:1.5px solid var(--line);border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.step .n{font-size:14px;font-weight:800;color:var(--blue);margin-bottom:8px}
+.step h3{font-size:20px;color:var(--ink);margin-bottom:8px;font-weight:800}
+.who .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{border:1.5px solid var(--ink);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:700;color:var(--ink)}
+.quote{background:var(--ink);color:#E7EAF0;border-radius:var(--r);padding:36px;font-size:18px;line-height:1.6}
+.quote small{display:block;margin-top:16px;font-size:14px;color:#9AA3B2;font-weight:600}
+.demo{background:var(--blue);color:#fff}
+.demo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.demo h2{color:#fff}.demo .sub{color:#DCE5FF}
+.demo ul{list-style:none;margin-top:24px}
+.demo li{padding:9px 0 9px 32px;position:relative;font-weight:600;font-size:16px}
+.demo li::before{content:'✓';position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:12px;font-weight:800}
+form{background:#fff;color:var(--text);border-radius:22px;padding:32px;box-shadow:0 30px 60px rgba(14,17,22,0.25)}
+form h3{color:var(--ink);font-size:22px;font-weight:800;margin-bottom:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:12px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1.5px solid #CBD2DC;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--blue-soft);border-color:var(--blue)}
+textarea{min-height:84px;resize:vertical}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:500;margin-top:14px;color:var(--text)}
+.consent input{width:auto;margin-top:3px}
+form .btn{width:100%;justify-content:center;margin-top:18px;cursor:pointer;font-family:inherit}
+.msg{display:none;margin-top:14px;padding:14px;border-radius:10px;font-size:14px;font-weight:700}
+.msg.ok{display:block;background:var(--green-soft);color:var(--green)}
+.msg.err{display:block;background:var(--red-soft);color:var(--red)}
+.hp{position:absolute;left:-9999px}
+footer{background:var(--ink);color:#9AA3B2;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer .logo{color:#fff}
+footer a:hover{color:#fff}
+@media(max-width:920px){.hero .wrap,.who .wrap,.demo .wrap{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr}nav ul{display:none}section{padding:72px 0}.row{grid-template-columns:1fr}.phones{height:540px;max-width:420px;margin:0 auto}.phone.p2{display:none}.phone.p1{left:50%;transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><i>✓</i>Superv</a>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#who">Who it's for</a></li>
+    </ul>
+    <a href="#demo" class="btn sm">Request a demo</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">For janitorial and facility teams</span>
+      <h1>Know every area was cleaned. <span>Without walking the floor.</span></h1>
+      <p class="lead">GPS check-in, checklists by area and photo proof on every cleaner's phone. Supervisors see the real status of every site, live.</p>
+      <div class="ctas">
+        <a href="#demo" class="btn">Request a demo</a>
+        <a href="#how" class="btn line">How it works</a>
+      </div>
+      <div class="checks"><span>Any phone</span><span>No app store</span><span>Works offline</span></div>
+    </div>
+
+    <div class="phones" aria-hidden="true">
+      <div class="phone p1"><div class="scr">
+        <div class="bar-top"><b>My shift</b><span class="badge b-blue">Employee</span></div>
+        <div class="pad">
+          <div class="me"><div class="av">NR</div><div><b>Nelson R.</b><small>▶ Shift active · 📍 GPS ✓</small></div></div>
+          <div class="prog"><div class="prog-h"><span>Today's areas</span><span>3 / 5</span></div><div class="meter"><div style="width:60%;background:var(--blue)"></div></div></div>
+          <div class="room"><div class="room-h">Washroom 2181 <span class="badge b-green">Done</span></div><div class="meter"><div style="width:100%;background:var(--green)"></div></div></div>
+          <div class="room"><div class="room-h">Break Room <span class="badge b-green">Done</span></div><div class="meter"><div style="width:100%;background:var(--green)"></div></div></div>
+          <div class="room"><div class="room-h">Meeting Room 2106 <span class="badge b-green">Done</span></div><div class="meter"><div style="width:100%;background:var(--green)"></div></div></div>
+          <div class="room"><div class="room-h">Staff Kitchen <span class="badge b-amber">4 / 6</span></div><div class="meter"><div style="width:66%;background:#D97706"></div></div></div>
+          <div class="room"><div class="room-h">Floor Care <span class="badge b-gray">To do</span></div><div class="meter"><div style="width:0"></div></div></div>
+        </div>
+      </div></div>
+
+      <div class="phone p2"><div class="scr">
+        <div class="bar-top"><b>Team today</b><span class="badge b-blue">Manager</span></div>
+        <div class="pad">
+          <div class="stats2"><div class="st"><b>4</b><small>Active now</small></div><div class="st"><b>17</b><small>Areas done</small></div></div>
+          <div class="emp"><div><b>Nelson R.</b><small>Site A · 3/5 areas</small></div><span class="badge b-green">Active</span></div>
+          <div class="emp"><div><b>Maria G.</b><small>Site B · 6/6 areas</small></div><span class="badge b-blue">Done</span></div>
+          <div class="emp"><div><b>Ahmed K.</b><small>Site A · 2/4 areas</small></div><span class="badge b-green">Active</span></div>
+          <div class="emp"><div><b>Sofia L.</b><small>Site C</small></div><span class="badge b-gray">Off</span></div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<section class="soft">
+  <div class="wrap center">
+    <div class="kicker">The problem</div>
+    <h2>Supervising cleaning shouldn't run on trust and paper</h2>
+    <p class="sub">When your team works across sites, floors and shifts, the same three questions come up every day.</p>
+    <div class="grid3">
+      <div class="card"><p class="q">"Did anyone actually clean that area?"</p><p>Each area closes with <b>photo proof and a timestamp</b>.</p></div>
+      <div class="card"><p class="q">"Was the cleaner really on site?"</p><p>Every shift starts with a <b>GPS check-in</b> you can open on a map.</p></div>
+      <div class="card"><p class="q">"What's left before the shift ends?"</p><p>Managers see <b>live progress by person and area</b>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap center">
+    <div class="kicker">Features</div>
+    <h2>Simple for cleaners. Complete for managers.</h2>
+    <p class="sub">Big buttons and clear contrast for use on the job, with the detail you need for clients and audits.</p>
+    <div class="grid3">
+      <div class="card"><div class="ico i1">📍</div><h3>GPS check-in</h3><p>Shift start is recorded with location and accuracy, viewable on a map.</p></div>
+      <div class="card"><div class="ico i2">✅</div><h3>Checklists by area</h3><p>Washrooms, kitchens, meeting rooms: each area type has its own task list.</p></div>
+      <div class="card"><div class="ico i3">📸</div><h3>Photo proof</h3><p>An area can't be closed until its tasks are done and a photo is taken.</p></div>
+      <div class="card"><div class="ico i4">📶</div><h3>Works offline</h3><p>No signal in the basement? Progress is saved on the phone and syncs later.</p></div>
+      <div class="card"><div class="ico i5">📊</div><h3>Live reports</h3><p>Shift times, tasks, photos and GPS for every employee, refreshed automatically.</p></div>
+      <div class="card"><div class="ico i6">💬</div><h3>WhatsApp invites</h3><p>New staff get a link and a personal code. No downloads, no passwords to forget.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="how">
+  <div class="wrap center">
+    <div class="kicker">How it works</div>
+    <h2>Running in three steps</h2>
+    <div class="steps">
+      <div class="step"><div class="n">Step 1</div><h3>Add your team</h3><p>Create each employee with their site, role and assigned areas.</p></div>
+      <div class="step"><div class="n">Step 2</div><h3>Send the invite</h3><p>Share the access link by WhatsApp. They open it on their phone and start.</p></div>
+      <div class="step"><div class="n">Step 3</div><h3>Supervise live</h3><p>Follow check-ins, completed areas and photos from your own phone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Who it's for</div>
+      <h2>Teams that clean spaces that matter</h2>
+      <p class="sub">From a single building to many sites across a region.</p>
+      <div class="chips"><span>Janitorial companies</span><span>Facility management</span><span>Healthcare sites</span><span>Offices</span><span>Schools</span><span>Property managers</span></div>
+    </div>
+    <div class="quote">
+      Superv was built by a facilities manager with more than five years running multi-site custodial operations, to answer one question every shift: was the work done right?
+      <small>IT · Founder, Calgary, Alberta</small>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap">
+    <div>
+      <h2>Join the Superv pilot program</h2>
+      <p class="sub">We are opening Superv to a small group of cleaning and facility companies. Tell us about your team and we will set up a demo with your own sites.</p>
+      <ul>
+        <li>A live demo built around your sites and areas</li>
+        <li>Personal onboarding for managers and staff</li>
+        <li>A direct line to the founder for feedback</li>
+      </ul>
+    </div>
+    <form id="demo-form" novalidate>
+      <h3>Request a demo</h3>
+      <div class="row">
+        <div><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+        <div><label for="f-company">Company *</label><input id="f-company" name="company" required autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="f-email">Work email *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="f-team">Team size</label><select id="f-team" name="team_size"><option value="">Choose</option><option>1 to 10</option><option>11 to 50</option><option>51 to 200</option><option>200+</option></select></div>
+        <div><label for="f-sites">Number of sites</label><select id="f-sites" name="sites"><option value="">Choose</option><option>1</option><option>2 to 5</option><option>6 to 20</option><option>20+</option></select></div>
+      </div>
+      <label for="f-msg">What would you like to improve?</label>
+      <textarea id="f-msg" name="message"></textarea>
+      <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Superv may contact me about this request, as described in the <a href="privacy.html" style="text-decoration:underline">privacy policy</a>.</label>
+      <button type="submit" class="btn">Request my demo</button>
+      <div class="msg" id="f-msg-box" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo"><i>✓</i>Superv</a>
+    <span>© 2026 Superv · Calgary, Alberta, Canada</span>
+    <span><a href="privacy.html">Privacy policy</a></span>
+  </div>
+</footer>
+
+<script>
+const WEBHOOK = 'https://hook.us2.make.com/5ypxanhbxoqciwzta4k2snuq7s1bl24b';
+const form = document.getElementById('demo-form');
+const box = document.getElementById('f-msg-box');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  box.className = 'msg';
+  const fd = new FormData(form);
+  if (fd.get('website_hp')) return;
+  const email = (fd.get('email') || '').trim();
+  if (!fd.get('name').trim() || !fd.get('company').trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !fd.get('consent')) {
+    box.textContent = 'Please fill in your name, company, a valid email and accept the privacy policy.';
+    box.className = 'msg err'; return;
+  }
+  const data = {};
+  for (const [k, v] of fd.entries()) if (k !== 'website_hp') data[k] = String(v).trim();
+  data.submitted_at = new Date().toISOString();
+  const btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
+  try {
+    await fetch(WEBHOOK, {method: 'POST', mode: 'no-cors', body: new URLSearchParams(data)});
+    form.reset();
+    box.textContent = 'Thank you! We received your request and will contact you soon.';
+    box.className = 'msg ok';
+  } catch (_) {
+    box.textContent = 'Something went wrong. Please try again in a moment.';
+    box.className = 'msg err';
+  }
+  btn.disabled = false; btn.textContent = 'Request my demo';
+});
+</script>
+</body>
+</html>
