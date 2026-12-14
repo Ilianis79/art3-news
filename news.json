@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-13",
-  "headline": "Holiday cheer meets opportunity: fresh grant, residency and education leads for Alberta artists",
+  "updated": "2026-12-14",
+  "headline": "New public art in Edmonton, a top Alberta arts award opens, and grant deadlines are closing in",
   "items": [
+    {
+      "type": "news",
+      "title": "Touchstone: a Dene-inspired bronze now stands at NAIT LRT Station",
+      "summary": "Edmonton artist Bruno Canadien's bronze sculpture Touchstone honours the Dene and Métis of the North and nods to the nearby Blatchford Airfield, where many northern Indigenous travellers first arrived. Its floral motifs draw on the beadwork of the artist's family matriarchs.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-14",
+      "source": "Edmonton Arts Council",
+      "url": "https://www.edmontonarts.ca/public-art/touchstone"
+    },
+    {
+      "type": "opportunity",
+      "title": "Nominations open: 2027 Lieutenant Governor of Alberta Distinguished Artist Award",
+      "summary": "The Lieutenant Governor of Alberta Arts Awards Foundation is accepting nominations for its 2027 Distinguished Artist Award, which honours Albertans with an outstanding body of work. Check the official page for the closing date and nomination guidelines.",
+      "region": "Alberta",
+      "date": "2026-12-14",
+      "source": "Lieutenant Governor of Alberta Arts Awards Foundation",
+      "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/"
+    },
     {
       "type": "education",
       "title": "AFA Summer School Project Funding for youth arts camps",
