@@ -1,7 +1,114 @@
 {
-  "updated": "2026-12-14",
-  "headline": "New public art in Edmonton, a top Alberta arts award opens, and grant deadlines are closing in",
+  "updated": "2026-12-15",
+  "headline": "An Edmonton landmark gets a second life, and Alberta artists have a fresh wave of calls to answer",
   "items": [
+    {
+      "type": "news",
+      "title": "Former Royal Alberta Museum will be saved and reimagined",
+      "summary": "Alberta has accepted a proposal led by Beljan Development to preserve the vacant Edmonton landmark instead of demolishing it. Plans include performing arts venues, a public market, and space for learning and Indigenous businesses, backed by a $10 million provincial preservation grant.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-15",
+      "source": "Government of Alberta",
+      "url": "https://www.alberta.ca/announcements.cfm?xID=982638F88D8F7-A642-5302-04BB9753A6C0DB7B"
+    },
+    {
+      "type": "news",
+      "title": "Rocky Mountain Listening Room turns 50",
+      "summary": "The volunteer-run Calgary folk and roots presenter celebrates its 50th anniversary with a season running January to May 2027. Its Spotlight Artist program gives emerging Alberta musicians paid shows and industry exposure.",
+      "region": "Calgary",
+      "date": "2026-12-15",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/news-information/blog/spotlight-rocky-mountain-listening-room/"
+    },
+    {
+      "type": "news",
+      "title": "National Gallery of Canada opens its holiday season",
+      "summary": "From December 19 to January 3, the Ottawa gallery offers open studios, themed tours and drawing sessions. Admission is free for visitors aged 24 and under, and the 2026 Sobey Art Award exhibition closes January 3.",
+      "region": "Ottawa, ON",
+      "date": "2026-12-15",
+      "source": "National Gallery of Canada",
+      "url": "https://www.newswire.ca/news-releases/experience-the-magic-of-the-holiday-season-at-the-national-gallery-of-canada-823072784.html"
+    },
+    {
+      "type": "residency",
+      "title": "Last call: Indigenous Fashion Creation Residency at Banff Centre",
+      "summary": "A hybrid residency for Indigenous designers working on embellishments and accessories, with workshops, studio practice and mentorship from April 5 to May 7, 2027. Applications close December 16.",
+      "region": "Banff, AB",
+      "date": "2026-12-15",
+      "deadline": "2026-12-16",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/19599"
+    },
+    {
+      "type": "residency",
+      "title": "Banff Centre Summer Writers 2027",
+      "summary": "A 12-day residency for writers in any genre, June 28 to July 9, 2027, with a personal studio and weekly one-on-one mentorship. Scholarships are available.",
+      "region": "Banff, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-02-03",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.affta.ab.ca/news/summer-writers-2027"
+    },
+    {
+      "type": "residency",
+      "title": "Gene Zwozdesky Artist in Residence 2027/2028 at MacEwan University",
+      "summary": "An Edmonton residency of up to four months starting September 2027, with a $15,000 grant plus travel and accommodation. The listing names Design as this year's discipline but also mentions Theatre, so confirm eligibility with MacEwan before applying.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-03-15",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/call-applications-20272028-gene-zwozdesky-artist-residence-program"
+    },
+    {
+      "type": "education",
+      "title": "VFX and Puppetry for Feature Film and TV at Banff Centre",
+      "summary": "A digital arts intensive in puppetry, performance, visual effects and digital character creation for the screen, May 10 to 21, 2027.",
+      "region": "Banff, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-01-06",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/19521"
+    },
+    {
+      "type": "education",
+      "title": "Truth and Reconciliation in the Arts: Accountability and Stewardship",
+      "summary": "A leadership program in Banff, March 14 to 19, 2027, for people leading reconciliation work in arts organizations that are not Indigenous-led.",
+      "region": "Banff, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-01-12",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/18351"
+    },
+    {
+      "type": "education",
+      "title": "Funded MFA at the University of Alberta: $30,000 a year",
+      "summary": "The Smartwear Revolution project is looking for a contemporary artist for a two-year funded MFA exploring art, technology, disability and care. The proposed start is September 2027.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-01-15",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/funded-mfa-opportunity-smartwear-revolution"
+    },
+    {
+      "type": "opportunity",
+      "title": "Town of Canmore call: Main Street welcoming entrance",
+      "summary": "Canmore is seeking professional artists and teams from Treaty 7 Territory or with strong Bow Valley ties for a semi-permanent entrance artwork with a budget of up to $10,000. This is the first of two stages.",
+      "region": "Canmore, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-01-15",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://affta.ab.ca/news/request-qualifications-town-canmore-call-art"
+    },
+    {
+      "type": "opportunity",
+      "title": "The Works Art & Design Festival 2027: call to enter",
+      "summary": "Artists, designers and curators at any career stage can propose temporary outdoor installations for Edmonton's public spaces on the theme SHIFT. The festival runs June 25 to July 6, 2027, and entries close at noon on January 20.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-15",
+      "deadline": "2027-01-20",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://affta.ab.ca/news/works-art-design-festival-2027-call-enter-now-open"
+    },
     {
       "type": "news",
       "title": "Touchstone: a Dene-inspired bronze now stands at NAIT LRT Station",
@@ -31,32 +138,12 @@
     },
     {
       "type": "grant",
-      "title": "Canada Council Artistic Creation grants: apply by December 31",
-      "summary": "Project funding for Canadian artists, groups and arts organizations to research, experiment, create and share new work. The current intake closes at the end of the year.",
+      "title": "Canada Council Artistic Creation grants: up to $75,000",
+      "summary": "Project funding for Canadian artists, groups and arts organizations to research, experiment, create and share new work. Confirm current availability and the closing date in the Canada Council portal before you plan your application.",
       "region": "Canada",
       "date": "2026-12-12",
-      "deadline": "2026-12-31",
       "source": "Canada Council for the Arts",
       "url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation"
-    },
-    {
-      "type": "news",
-      "title": "Calgary Arts Development hosts its Holiday Open House",
-      "summary": "The city's arts development authority invites the local arts community to its annual holiday gathering on Monday, December 14.",
-      "region": "Calgary",
-      "date": "2026-12-12",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/"
-    },
-    {
-      "type": "opportunity",
-      "title": "Job: acting director of arts investments at Calgary Arts Development",
-      "summary": "A 13-month, full-time contract covering a parental leave. Applications are considered best by December 14.",
-      "region": "Calgary",
-      "date": "2026-12-12",
-      "deadline": "2026-12-14",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/"
     },
     {
       "type": "news",
@@ -99,12 +186,12 @@
     {
       "type": "residency",
       "title": "Banff Centre Literary Journalism residency 2027",
-      "summary": "A 19-day self-directed writing residency in Banff, May 31 to June 18, 2027, with a Banff Centre arts scholarship that covers part of the program fee. Applications close January 6, 2027.",
+      "summary": "A self-directed writing residency in Banff, May 31 to June 18, 2027, with a Banff Centre arts scholarship that covers tuition and part of the room and board. Applications close January 13, 2027.",
       "region": "Banff, AB",
       "date": "2026-12-12",
-      "deadline": "2027-01-06",
+      "deadline": "2027-01-13",
       "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/"
+      "url": "https://www.banffcentre.ca/node/19384"
     },
     {
       "type": "residency",
