@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-15",
-  "headline": "An Edmonton landmark gets a second life, and Alberta artists have a fresh wave of calls to answer",
+  "updated": "2026-12-16",
+  "headline": "Ottawa wants to hear from artists on a new tax credit, and Calgary's Sled Island reveals its 2027 curator",
   "items": [
+    {
+      "type": "opportunity",
+      "title": "Artists, have your say on the new Canada Creative Credit",
+      "summary": "Ottawa is designing a form of tax relief to help artists create, produce and build cultural businesses. All Canadian artists can fill out the online questionnaire, and anyone can send a written submission, until January 15, 2027.",
+      "region": "Canada",
+      "date": "2026-12-16",
+      "deadline": "2027-01-15",
+      "source": "Canadian Heritage",
+      "url": "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
+    },
+    {
+      "type": "news",
+      "title": "Canada's music sector gets $67 million",
+      "summary": "Canadian Heritage announced the funding on December 14. It flows through five Canada Music Fund partners, including $31.5 million for FACTOR and $5 million for the Indigenous Music Office.",
+      "region": "Canada",
+      "date": "2026-12-16",
+      "source": "Canadian Heritage",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/minister-miller-announces-support-to-strengthen-canadas-music-sector.html"
+    },
+    {
+      "type": "news",
+      "title": "Sled Island names Nabihah Iqbal guest curator for 2027",
+      "summary": "The UK musician, producer and broadcaster will help shape the Calgary festival, which runs June 16 to 20, 2027. She also performs on June 18, and passes are already on sale.",
+      "region": "Calgary",
+      "date": "2026-12-16",
+      "source": "Sled Island",
+      "url": "https://www.sledisland.com/slog/2026/12/10/nabihah-iqbal-announced-as-guest-curator-for-sled-island-2027"
+    },
+    {
+      "type": "opportunity",
+      "title": "Alberta Craft call: Vulture Culture, Exploring the Art of Death",
+      "summary": "Canadian craft artists can submit work made with bone, hide, taxidermy and other natural remnants for a 2027 exhibition in Edmonton and Calgary. Artists outside Alberta need an Alberta Craft membership.",
+      "region": "Edmonton and Calgary",
+      "date": "2026-12-16",
+      "deadline": "2027-01-01",
+      "source": "Alberta Craft Council",
+      "url": "https://www.albertacraft.ab.ca/vc-call-submissions"
+    },
+    {
+      "type": "opportunity",
+      "title": "Tour the Prairies with Prairie Debut",
+      "summary": "Emerging and established classical and global musicians can apply to tour Alberta, Saskatchewan, Manitoba and Yukon with a full concert program, plus school concerts and workshops.",
+      "region": "Alberta and the Prairies",
+      "date": "2026-12-16",
+      "deadline": "2027-01-29",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/apply-tour-prairie-debut"
+    },
+    {
+      "type": "opportunity",
+      "title": "Emerging Artists Unleashed 2027 for Alberta art students",
+      "summary": "The Alberta Society of Artists invites full-time post-secondary visual arts students living in Alberta to show their work. Submitting is free, though artists are not paid.",
+      "region": "Alberta",
+      "date": "2026-12-16",
+      "deadline": "2027-02-15",
+      "source": "Alberta Society of Artists",
+      "url": "https://www.albertasocietyofartists.com/emerging-artists-unleashed-2027-applications/"
+    },
+    {
+      "type": "residency",
+      "title": "Creator in Residence at Library and Archives Canada",
+      "summary": "An eight-month residency starting in April 2027 with the national library and archives. Applications close January 13, 2027 at 11:59 p.m. Pacific; check the official page for eligibility.",
+      "region": "Canada",
+      "date": "2026-12-16",
+      "deadline": "2027-01-13",
+      "source": "Library and Archives Canada",
+      "url": "https://www.canada.ca/en/library-archives/corporate/about-us/strategies-initiatives/creator-residence.html"
+    },
+    {
+      "type": "residency",
+      "title": "Banff Centre Chamber Music 2027",
+      "summary": "A chamber music residency from July 5 to 17, 2027, with masterclasses, mentorship and performances. It is for classically trained musicians and composers who are in or recently finished post-secondary study.",
+      "region": "Banff, AB",
+      "date": "2026-12-16",
+      "deadline": "2027-01-13",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/music/chamber-music-2027"
+    },
+    {
+      "type": "residency",
+      "title": "Embodied Making: performance art residency at Banff Centre",
+      "summary": "Five weeks in Banff, July 5 to August 6, 2027, for visual artists and duos exploring how performance meets images and objects. Includes a private studio and mentorship, and scholarships are available.",
+      "region": "Banff, AB",
+      "date": "2026-12-16",
+      "deadline": "2027-02-17",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.affta.ab.ca/news/visual-arts-embodied-making-performance-art-images-and-objects-banff-centre"
+    },
     {
       "type": "news",
       "title": "Former Royal Alberta Museum will be saved and reimagined",
@@ -32,7 +120,7 @@
     {
       "type": "residency",
       "title": "Last call: Indigenous Fashion Creation Residency at Banff Centre",
-      "summary": "A hybrid residency for Indigenous designers working on embellishments and accessories, with workshops, studio practice and mentorship from April 5 to May 7, 2027. Applications close December 16.",
+      "summary": "A hybrid residency for Indigenous designers working on embellishments and accessories, with workshops, studio practice and mentorship from April 5 to May 7, 2027. Applications close today, December 16.",
       "region": "Banff, AB",
       "date": "2026-12-15",
       "deadline": "2026-12-16",
@@ -121,29 +209,31 @@
     {
       "type": "opportunity",
       "title": "Nominations open: 2027 Lieutenant Governor of Alberta Distinguished Artist Award",
-      "summary": "The Lieutenant Governor of Alberta Arts Awards Foundation is accepting nominations for its 2027 Distinguished Artist Award, which honours Albertans with an outstanding body of work. Check the official page for the closing date and nomination guidelines.",
+      "summary": "Know an Alberta artist with an outstanding body of work? Up to three awards of $50,000 each are given, along with a two-week residency in Banff. Anyone can nominate, but artists cannot nominate themselves.",
       "region": "Alberta",
       "date": "2026-12-14",
       "source": "Lieutenant Governor of Alberta Arts Awards Foundation",
-      "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/"
+      "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/",
+      "deadline": "2027-02-22"
     },
     {
       "type": "education",
       "title": "AFA Summer School Project Funding for youth arts camps",
-      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists over at least five days. Check the official page for the next intake date.",
+      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists. Funding covers up to 40% of eligible expenses, and the next deadline is October 1, 2027.",
       "region": "Alberta",
       "date": "2026-12-13",
       "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding"
+      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding",
+      "deadline": "2027-10-01"
     },
     {
       "type": "grant",
-      "title": "Canada Council Artistic Creation grants: up to $75,000",
-      "summary": "Project funding for Canadian artists, groups and arts organizations to research, experiment, create and share new work. Confirm current availability and the closing date in the Canada Council portal before you plan your application.",
+      "title": "Canada Council for the Arts: Artistic Creation grants",
+      "summary": "Project funding for Canadian artists, groups and arts organizations, from first idea to public presentation. Applications are accepted any time before your project starts; check the Canada Council portal for current amounts and conditions.",
       "region": "Canada",
       "date": "2026-12-12",
       "source": "Canada Council for the Arts",
-      "url": "https://canadacouncil.ca/funding/grants/upcoming-funding-opportunities/artistic-creation"
+      "url": "https://canadacouncil.ca/funding/grants/explore-and-create"
     },
     {
       "type": "news",
@@ -156,13 +246,13 @@
     },
     {
       "type": "grant",
-      "title": "Grant guide for creators in 2027",
-      "summary": "A planning guide that gathers 2027 funding sources across Canada, including a $7,000 scholarship for young Alberta writers with a March 1 deadline.",
-      "region": "Canada",
+      "title": "Four $7,000 AFA scholarships for young Alberta artists",
+      "summary": "The Alberta Foundation for the Arts offers annual $7,000 scholarships in literary arts, film and video, performing arts and visual arts. They are for young Albertans in eligible training programs, and all four close March 1, 2027.",
+      "region": "Alberta",
       "date": "2026-12-12",
       "deadline": "2027-03-01",
-      "source": "Magazine Awards",
-      "url": "https://magazine-awards.com/en/grants-for-creators"
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding"
     },
     {
       "type": "grant",
@@ -172,16 +262,7 @@
       "date": "2026-12-12",
       "deadline": "2027-03-01",
       "source": "Alberta Foundation for the Arts",
-      "url": "https://affta.ab.ca/funding/find-funding"
-    },
-    {
-      "type": "grant",
-      "title": "Calgary Arts Development: Artist Development Microgrant",
-      "summary": "One-time funding for Calgary-based artists, collectives and cultural workers in any discipline, for training, mentorship or career promotion. The program usually opens two intakes a year; watch for the 2027 guidelines.",
-      "region": "Calgary",
-      "date": "2026-12-12",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/grant-investment-programs"
+      "url": "https://www.affta.ab.ca/funding/find-funding"
     },
     {
       "type": "residency",
@@ -195,35 +276,17 @@
     },
     {
       "type": "residency",
-      "title": "Banff Centre independent residencies for theatre and dance 2027-28",
-      "summary": "Rehearsal and dance studio time in Banff to start or advance a project, with date windows from April 2027 to March 2028. Check the Banff Centre site for the application deadline.",
-      "region": "Banff, AB",
-      "date": "2026-12-12",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/"
-    },
-    {
-      "type": "residency",
-      "title": "Canada Council International Residencies: up to $20,000",
-      "summary": "Grants for Canadian artists, arts workers and groups invited to a residency outside Canada of at least five consecutive days, for research, creation and networking.",
+      "title": "Canada Council: support for residencies abroad",
+      "summary": "Funding for Canadian artists, curators, arts professionals and groups invited to a residency by an international organization. Create your portal profile at least 30 days before you apply, and confirm current amounts and availability there.",
       "region": "Canada / abroad",
       "date": "2026-12-12",
       "source": "Canada Council for the Arts",
-      "url": "https://canadacouncil.ca/funding/grants/arts-abroad"
-    },
-    {
-      "type": "residency",
-      "title": "Alberta's Artist in Residence and Arts Ambassador",
-      "summary": "Each year the Government of Alberta funds one Alberta-based artist for a one-year term to create a project that promotes the value of the arts in the province. Calls usually open in spring.",
-      "region": "Alberta",
-      "date": "2026-12-12",
-      "source": "Government of Alberta",
-      "url": "https://www.alberta.ca/alberta-artist-residence"
+      "url": "https://canadacouncil.ca/funding/grants/arts-abroad/residencies"
     },
     {
       "type": "education",
       "title": "Artists and Education funding for Alberta schools",
-      "summary": "Alberta K-12 schools can receive up to $15,000 to bring professional Alberta artists into classrooms for interactive arts residencies. Schools can apply together. Next deadline: May 3, 2027.",
+      "summary": "Alberta K-12 schools can receive up to $15,000 toward the fee of a professional Alberta artist for a classroom residency. Schools can apply together. Next deadline: May 3, 2027.",
       "region": "Alberta",
       "date": "2026-12-12",
       "deadline": "2027-05-03",
