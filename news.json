@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-17",
-  "headline": "Treaty 7 artists are invited to transform a Calgary landmark, and YYC What's On wants your events by Monday",
+  "updated": "2026-12-18",
+  "headline": "Two artists will win $25,000 and a Toronto solo show, and Treaty 7 artists can still shape The Confluence",
   "items": [
+    {
+      "type": "opportunity",
+      "title": "CIBC C2 Art Program 2027: $25,000 and a solo show in Toronto",
+      "summary": "Canadian artists with 2 to 10 years of professional practice can apply to CIBC's C2 Create and Curate program. Two artists will each receive $25,000 to make new work and a solo exhibition at CIBC Square in Toronto, with travel to the opening covered.",
+      "region": "National",
+      "date": "2026-12-18",
+      "deadline": "2027-01-10",
+      "source": "CIBC",
+      "url": "https://www.cibc.com/en/about-cibc/create-and-curate/apply.html"
+    },
     {
       "type": "opportunity",
       "title": "Treaty 7 artists: create a new public artwork for The Confluence",
@@ -266,16 +276,6 @@
       "deadline": "2027-03-01",
       "source": "Alberta Foundation for the Arts",
       "url": "https://www.affta.ab.ca/funding/find-funding"
-    },
-    {
-      "type": "residency",
-      "title": "Banff Centre Literary Journalism residency 2027",
-      "summary": "A self-directed writing residency in Banff, May 31 to June 18, 2027, with a Banff Centre arts scholarship that covers tuition and part of the room and board. Applications close January 13, 2027.",
-      "region": "Banff, AB",
-      "date": "2026-12-12",
-      "deadline": "2027-01-13",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/node/19384"
     },
     {
       "type": "residency",
