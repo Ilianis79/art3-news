@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-18",
-  "headline": "Two artists will win $25,000 and a Toronto solo show, and Treaty 7 artists can still shape The Confluence",
+  "updated": "2026-12-19",
+  "headline": "Calgary is coming back to the arts: new survey numbers, a $30,000 City microgrant and a Banff comics residency",
   "items": [
+    {
+      "type": "news",
+      "title": "Calgarians are coming back to the arts, but cost is the top barrier",
+      "summary": "Calgary Arts Development's 2026 Citizen Engagement Survey finds 39% of Calgarians are deeply immersed in the arts, close to pre-pandemic levels. Price is the main obstacle for 41% of people, and about two-thirds worry that AI will hurt artists' incomes.",
+      "region": "Calgary",
+      "date": "2026-12-19",
+      "deadline": null,
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/news-information/reports-research/2026-calgary-citizen-engagement-survey-calgary-arts-development/"
+    },
+    {
+      "type": "grant",
+      "title": "City of Calgary Arts and Culture Microgrant: up to $30,000 for 2027 projects",
+      "summary": "Calgary non-profits, charities and community associations can get up to $5,000 (ongoing intake) or up to $30,000 for new arts and culture projects taking place in 2027. Applications open January 7, 2027; the first Tier 2 intake closes March 3, 2027.",
+      "region": "Calgary",
+      "date": "2026-12-19",
+      "deadline": "2027-03-03",
+      "source": "City of Calgary",
+      "url": "https://www.calgary.ca/arts-culture/microgrant.html"
+    },
+    {
+      "type": "residency",
+      "title": "Comics and Graphic Novels Residency 2027 at Banff Centre",
+      "summary": "A 12-day residency in Banff, July 26 to August 6, 2027, for cartoonists, graphic novelists and writer-illustrator teams working on a specific project. Each artist gets a private studio and weekly mentoring, and scholarships are available.",
+      "region": "Alberta",
+      "date": "2026-12-19",
+      "deadline": "2027-03-03",
+      "source": "Banff Centre via Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/comics-and-graphic-novels-2027-banff-centre"
+    },
+    {
+      "type": "education",
+      "title": "Financial Sustainability for Arts and Culture Leaders at Banff Centre",
+      "summary": "A six-day program, May 16 to 21, 2027, for arts and heritage professionals who want to strengthen fundraising and diversify revenue. Participants work through real case studies and leave with a practical plan for their organization.",
+      "region": "Alberta",
+      "date": "2026-12-19",
+      "deadline": "2027-03-02",
+      "source": "Banff Centre via Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/financial-sustainability-arts-and-culture-leaders-banff-centre"
+    },
     {
       "type": "opportunity",
       "title": "CIBC C2 Art Program 2027: $25,000 and a solo show in Toronto",
@@ -91,16 +131,6 @@
     },
     {
       "type": "opportunity",
-      "title": "Alberta Craft call: Vulture Culture, Exploring the Art of Death",
-      "summary": "Canadian craft artists can submit work made with bone, hide, taxidermy and other natural remnants for a 2027 exhibition in Edmonton and Calgary. Artists outside Alberta need an Alberta Craft membership.",
-      "region": "Edmonton and Calgary",
-      "date": "2026-12-16",
-      "deadline": "2027-01-01",
-      "source": "Alberta Craft Council",
-      "url": "https://www.albertacraft.ab.ca/vc-call-submissions"
-    },
-    {
-      "type": "opportunity",
       "title": "Tour the Prairies with Prairie Debut",
       "summary": "Emerging and established classical and global musicians can apply to tour Alberta, Saskatchewan, Manitoba and Yukon with a full concert program, plus school concerts and workshops.",
       "region": "Alberta and the Prairies",
@@ -128,16 +158,6 @@
       "deadline": "2027-01-13",
       "source": "Library and Archives Canada",
       "url": "https://www.canada.ca/en/library-archives/corporate/about-us/strategies-initiatives/creator-residence.html"
-    },
-    {
-      "type": "residency",
-      "title": "Banff Centre Chamber Music 2027",
-      "summary": "A chamber music residency from July 5 to 17, 2027, with masterclasses, mentorship and performances. It is for classically trained musicians and composers who are in or recently finished post-secondary study.",
-      "region": "Banff, AB",
-      "date": "2026-12-16",
-      "deadline": "2027-01-13",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/programs/music/chamber-music-2027"
     },
     {
       "type": "residency",
@@ -207,26 +227,6 @@
       "deadline": "2027-01-15",
       "source": "Alberta Foundation for the Arts",
       "url": "https://www.affta.ab.ca/news/funded-mfa-opportunity-smartwear-revolution"
-    },
-    {
-      "type": "opportunity",
-      "title": "Town of Canmore call: Main Street welcoming entrance",
-      "summary": "Canmore is seeking professional artists and teams from Treaty 7 Territory or with strong Bow Valley ties for a semi-permanent entrance artwork with a budget of up to $10,000. This is the first of two stages.",
-      "region": "Canmore, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-01-15",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://affta.ab.ca/news/request-qualifications-town-canmore-call-art"
-    },
-    {
-      "type": "opportunity",
-      "title": "The Works Art & Design Festival 2027: call to enter",
-      "summary": "Artists, designers and curators at any career stage can propose temporary outdoor installations for Edmonton's public spaces on the theme SHIFT. The festival runs June 25 to July 6, 2027, and entries close at noon on January 20.",
-      "region": "Edmonton, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-01-20",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://affta.ab.ca/news/works-art-design-festival-2027-call-enter-now-open"
     },
     {
       "type": "opportunity",
