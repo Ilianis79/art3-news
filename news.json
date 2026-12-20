@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-19",
-  "headline": "Calgary is coming back to the arts: new survey numbers, a $30,000 City microgrant and a Banff comics residency",
+  "updated": "2026-12-20",
+  "headline": "Last call for YYC What's On, a $25,000 CIBC prize closing January 10, and AFA grants confirmed for March 1",
   "items": [
+    {
+      "type": "education",
+      "title": "AFA Summer School Project Funding for youth arts camps",
+      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists. Funding covers up to 40% of eligible expenses, and the next deadline is October 1, 2027.",
+      "region": "Alberta",
+      "date": "2026-12-20",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding",
+      "deadline": "2027-10-01"
+    },
+    {
+      "type": "grant",
+      "title": "Canada Council for the Arts: Artistic Creation grants",
+      "summary": "Project funding for Canadian artists, groups and arts organizations, from first idea to public presentation. Applications are accepted any time before your project starts; check the Canada Council portal for current amounts and conditions.",
+      "region": "Canada",
+      "date": "2026-12-20",
+      "source": "Canada Council for the Arts",
+      "url": "https://canadacouncil.ca/funding/grants/explore-and-create"
+    },
+    {
+      "type": "grant",
+      "title": "Four $7,000 AFA scholarships for young Alberta artists",
+      "summary": "The Alberta Foundation for the Arts offers annual $7,000 scholarships in literary arts, film and video, performing arts and visual arts. They are for young Albertans in eligible training programs, and all four close March 1, 2027.",
+      "region": "Alberta",
+      "date": "2026-12-20",
+      "deadline": "2027-03-01",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding"
+    },
+    {
+      "type": "grant",
+      "title": "Alberta Foundation for the Arts: individual project grants up to $18,000",
+      "summary": "Project funding for Alberta artists, arts administrators and ensembles in literary, visual and media arts, music, dance, theatre and Indigenous arts. Applicants must have lived in Alberta for at least a year. Next intake closes March 1, 2027.",
+      "region": "Alberta",
+      "date": "2026-12-20",
+      "deadline": "2027-03-01",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding"
+    },
+    {
+      "type": "residency",
+      "title": "Canada Council: support for residencies abroad",
+      "summary": "Funding for Canadian artists, curators, arts professionals and groups invited to a residency by an international organization. Create your portal profile at least 30 days before you apply, and confirm current amounts and availability there.",
+      "region": "Canada / abroad",
+      "date": "2026-12-20",
+      "source": "Canada Council for the Arts",
+      "url": "https://canadacouncil.ca/funding/grants/arts-abroad/residencies"
+    },
+    {
+      "type": "education",
+      "title": "Artists and Education funding for Alberta schools",
+      "summary": "Alberta K-12 schools can receive up to $15,000 toward the fee of a professional Alberta artist for a classroom residency. Schools can apply together. Next deadline: May 3, 2027.",
+      "region": "Alberta",
+      "date": "2026-12-20",
+      "deadline": "2027-05-03",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/funding/find-funding/artists-and-education-funding"
+    },
     {
       "type": "news",
       "title": "Calgarians are coming back to the arts, but cost is the top barrier",
@@ -237,64 +295,6 @@
       "source": "Lieutenant Governor of Alberta Arts Awards Foundation",
       "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/",
       "deadline": "2027-02-22"
-    },
-    {
-      "type": "education",
-      "title": "AFA Summer School Project Funding for youth arts camps",
-      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists. Funding covers up to 40% of eligible expenses, and the next deadline is October 1, 2027.",
-      "region": "Alberta",
-      "date": "2026-12-13",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding",
-      "deadline": "2027-10-01"
-    },
-    {
-      "type": "grant",
-      "title": "Canada Council for the Arts: Artistic Creation grants",
-      "summary": "Project funding for Canadian artists, groups and arts organizations, from first idea to public presentation. Applications are accepted any time before your project starts; check the Canada Council portal for current amounts and conditions.",
-      "region": "Canada",
-      "date": "2026-12-12",
-      "source": "Canada Council for the Arts",
-      "url": "https://canadacouncil.ca/funding/grants/explore-and-create"
-    },
-    {
-      "type": "grant",
-      "title": "Four $7,000 AFA scholarships for young Alberta artists",
-      "summary": "The Alberta Foundation for the Arts offers annual $7,000 scholarships in literary arts, film and video, performing arts and visual arts. They are for young Albertans in eligible training programs, and all four close March 1, 2027.",
-      "region": "Alberta",
-      "date": "2026-12-12",
-      "deadline": "2027-03-01",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding"
-    },
-    {
-      "type": "grant",
-      "title": "Alberta Foundation for the Arts: individual project grants up to $18,000",
-      "summary": "Project funding for Alberta artists, arts administrators and ensembles in literary, visual and media arts, music, dance, theatre and Indigenous arts. Applicants must have lived in Alberta for at least a year. Next intake closes March 1, 2027.",
-      "region": "Alberta",
-      "date": "2026-12-12",
-      "deadline": "2027-03-01",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding"
-    },
-    {
-      "type": "residency",
-      "title": "Canada Council: support for residencies abroad",
-      "summary": "Funding for Canadian artists, curators, arts professionals and groups invited to a residency by an international organization. Create your portal profile at least 30 days before you apply, and confirm current amounts and availability there.",
-      "region": "Canada / abroad",
-      "date": "2026-12-12",
-      "source": "Canada Council for the Arts",
-      "url": "https://canadacouncil.ca/funding/grants/arts-abroad/residencies"
-    },
-    {
-      "type": "education",
-      "title": "Artists and Education funding for Alberta schools",
-      "summary": "Alberta K-12 schools can receive up to $15,000 toward the fee of a professional Alberta artist for a classroom residency. Schools can apply together. Next deadline: May 3, 2027.",
-      "region": "Alberta",
-      "date": "2026-12-12",
-      "deadline": "2027-05-03",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding/artists-and-education-funding"
     }
   ]
 }
