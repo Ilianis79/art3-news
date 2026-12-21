@@ -1,7 +1,96 @@
 {
-  "updated": "2026-12-20",
-  "headline": "Last call for YYC What's On, a $25,000 CIBC prize closing January 10, and AFA grants confirmed for March 1",
+  "updated": "2026-12-21",
+  "headline": "Two Banff Centre programs close January 13, YYC What's On takes events until today, and holiday theatre plays on in Calgary",
   "items": [
+    {
+      "type": "news",
+      "title": "Two holiday shows still on stage at Werklund Centre",
+      "summary": "Theatre Calgary's A Christmas Carol plays the Max Bell Theatre until December 27, with a relaxed matinee on closing day. Next door at the Martha Cohen Theatre, Alberta Theatre Projects presents The Hobbit until January 3, suggested for ages 7 and up.",
+      "region": "Calgary",
+      "date": "2026-12-21",
+      "source": "Werklund Centre and Theatre Calgary",
+      "url": "https://werklundcentre.ca/whats-on/the-hobbit"
+    },
+    {
+      "type": "residency",
+      "title": "Literary Journalism 2027 at Banff Centre",
+      "summary": "Three weeks in Banff, May 31 to June 18, 2027, for experienced non-fiction writers, journalists, critics and artists working in English. A scholarship brings the participant cost down to $1,921.50, and Indigenous artists from Canada receive full coverage.",
+      "region": "Banff, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-01-13",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/literary-arts/literary-journalism-2027"
+    },
+    {
+      "type": "education",
+      "title": "Chamber Music 2027 at Banff Centre",
+      "summary": "A summer program, July 5 to 17, 2027, for classically trained instrumentalists and composers who are studying at post-secondary level or have recently graduated. Scholarships cover tuition and part of accommodation and meals.",
+      "region": "Banff, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-01-13",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/music/chamber-music-2027"
+    },
+    {
+      "type": "residency",
+      "title": "Banff Centre Summer Writers 2027",
+      "summary": "A 12-day residency for writers in any genre, June 28 to July 9, 2027, with a personal studio and weekly one-on-one mentorship. Scholarships are available.",
+      "region": "Banff, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-02-03",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.affta.ab.ca/news/summer-writers-2027"
+    },
+    {
+      "type": "residency",
+      "title": "Gene Zwozdesky Artist in Residence 2027/2028 at MacEwan University",
+      "summary": "An Edmonton residency of up to four months starting September 2027, with a $15,000 grant plus travel and accommodation. The listing names Design as this year's discipline but also mentions Theatre, so confirm eligibility with MacEwan before applying.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-03-15",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/call-applications-20272028-gene-zwozdesky-artist-residence-program"
+    },
+    {
+      "type": "education",
+      "title": "VFX and Puppetry for Feature Film and TV at Banff Centre",
+      "summary": "A digital arts intensive in puppetry, performance, visual effects and digital character creation for the screen, May 10 to 21, 2027.",
+      "region": "Banff, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-01-06",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/19521"
+    },
+    {
+      "type": "education",
+      "title": "Truth and Reconciliation in the Arts: Accountability and Stewardship",
+      "summary": "A leadership program in Banff, March 14 to 19, 2027, for people leading reconciliation work in arts organizations that are not Indigenous-led.",
+      "region": "Banff, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-01-12",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/18351"
+    },
+    {
+      "type": "education",
+      "title": "Funded MFA at the University of Alberta: $30,000 a year",
+      "summary": "The Smartwear Revolution project is looking for a contemporary artist for a two-year funded MFA exploring art, technology, disability and care. The proposed start is September 2027.",
+      "region": "Edmonton, AB",
+      "date": "2026-12-21",
+      "deadline": "2027-01-15",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/funded-mfa-opportunity-smartwear-revolution"
+    },
+    {
+      "type": "opportunity",
+      "title": "Nominations open: 2027 Lieutenant Governor of Alberta Distinguished Artist Award",
+      "summary": "Know an Alberta artist with an outstanding body of work? Up to three awards of $50,000 each are given, along with a two-week residency in Banff. Anyone can nominate, but artists cannot nominate themselves.",
+      "region": "Alberta",
+      "date": "2026-12-21",
+      "source": "Lieutenant Governor of Alberta Arts Awards Foundation",
+      "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/",
+      "deadline": "2027-02-22"
+    },
     {
       "type": "education",
       "title": "AFA Summer School Project Funding for youth arts camps",
@@ -170,24 +259,6 @@
       "url": "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
     },
     {
-      "type": "news",
-      "title": "Canada's music sector gets $67 million",
-      "summary": "Canadian Heritage announced the funding on December 14. It flows through five Canada Music Fund partners, including $31.5 million for FACTOR and $5 million for the Indigenous Music Office.",
-      "region": "Canada",
-      "date": "2026-12-16",
-      "source": "Canadian Heritage",
-      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/minister-miller-announces-support-to-strengthen-canadas-music-sector.html"
-    },
-    {
-      "type": "news",
-      "title": "Sled Island names Nabihah Iqbal guest curator for 2027",
-      "summary": "The UK musician, producer and broadcaster will help shape the Calgary festival, which runs June 16 to 20, 2027. She also performs on June 18, and passes are already on sale.",
-      "region": "Calgary",
-      "date": "2026-12-16",
-      "source": "Sled Island",
-      "url": "https://www.sledisland.com/slog/2026/12/10/nabihah-iqbal-announced-as-guest-curator-for-sled-island-2027"
-    },
-    {
       "type": "opportunity",
       "title": "Tour the Prairies with Prairie Debut",
       "summary": "Emerging and established classical and global musicians can apply to tour Alberta, Saskatchewan, Manitoba and Yukon with a full concert program, plus school concerts and workshops.",
@@ -226,75 +297,6 @@
       "deadline": "2027-02-17",
       "source": "Banff Centre for Arts and Creativity",
       "url": "https://www.affta.ab.ca/news/visual-arts-embodied-making-performance-art-images-and-objects-banff-centre"
-    },
-    {
-      "type": "news",
-      "title": "Rocky Mountain Listening Room turns 50",
-      "summary": "The volunteer-run Calgary folk and roots presenter celebrates its 50th anniversary with a season running January to May 2027. Its Spotlight Artist program gives emerging Alberta musicians paid shows and industry exposure.",
-      "region": "Calgary",
-      "date": "2026-12-15",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/news-information/blog/spotlight-rocky-mountain-listening-room/"
-    },
-    {
-      "type": "residency",
-      "title": "Banff Centre Summer Writers 2027",
-      "summary": "A 12-day residency for writers in any genre, June 28 to July 9, 2027, with a personal studio and weekly one-on-one mentorship. Scholarships are available.",
-      "region": "Banff, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-02-03",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.affta.ab.ca/news/summer-writers-2027"
-    },
-    {
-      "type": "residency",
-      "title": "Gene Zwozdesky Artist in Residence 2027/2028 at MacEwan University",
-      "summary": "An Edmonton residency of up to four months starting September 2027, with a $15,000 grant plus travel and accommodation. The listing names Design as this year's discipline but also mentions Theatre, so confirm eligibility with MacEwan before applying.",
-      "region": "Edmonton, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-03-15",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/news/call-applications-20272028-gene-zwozdesky-artist-residence-program"
-    },
-    {
-      "type": "education",
-      "title": "VFX and Puppetry for Feature Film and TV at Banff Centre",
-      "summary": "A digital arts intensive in puppetry, performance, visual effects and digital character creation for the screen, May 10 to 21, 2027.",
-      "region": "Banff, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-01-06",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/node/19521"
-    },
-    {
-      "type": "education",
-      "title": "Truth and Reconciliation in the Arts: Accountability and Stewardship",
-      "summary": "A leadership program in Banff, March 14 to 19, 2027, for people leading reconciliation work in arts organizations that are not Indigenous-led.",
-      "region": "Banff, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-01-12",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/node/18351"
-    },
-    {
-      "type": "education",
-      "title": "Funded MFA at the University of Alberta: $30,000 a year",
-      "summary": "The Smartwear Revolution project is looking for a contemporary artist for a two-year funded MFA exploring art, technology, disability and care. The proposed start is September 2027.",
-      "region": "Edmonton, AB",
-      "date": "2026-12-15",
-      "deadline": "2027-01-15",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/news/funded-mfa-opportunity-smartwear-revolution"
-    },
-    {
-      "type": "opportunity",
-      "title": "Nominations open: 2027 Lieutenant Governor of Alberta Distinguished Artist Award",
-      "summary": "Know an Alberta artist with an outstanding body of work? Up to three awards of $50,000 each are given, along with a two-week residency in Banff. Anyone can nominate, but artists cannot nominate themselves.",
-      "region": "Alberta",
-      "date": "2026-12-14",
-      "source": "Lieutenant Governor of Alberta Arts Awards Foundation",
-      "url": "https://artsawards.ca/distinguished-artists/nominate-a-distinguished-artist/",
-      "deadline": "2027-02-22"
     }
   ]
 }
