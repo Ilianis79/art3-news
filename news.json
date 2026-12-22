@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-21",
-  "headline": "Two Banff Centre programs close January 13, YYC What's On takes events until today, and holiday theatre plays on in Calgary",
+  "updated": "2026-12-22",
+  "headline": "Vote in the Calgary theatre awards before December 31, craft artists have until January 1, and CIFF opens its 2027 call",
   "items": [
+    {
+      "type": "news",
+      "title": "Last call to vote in the 2026 BroadwayWorld Calgary Awards",
+      "summary": "Audience voting for the 2026 BroadwayWorld Calgary Awards is open until December 31. StoryBook Theatre's School of Rock leads the Best Musical race so far, with Theatre Calgary's Come From Away also in the running.",
+      "region": "Calgary",
+      "date": "2026-12-22",
+      "source": "BroadwayWorld",
+      "url": "https://www.broadwayworld.com/calgary/article/Final-Weeks-To-Vote-For-The-2026-BroadwayWorld-Calgary-Awards-SCHOOL-OF-ROCK-Leads-Best-Musical-20261221"
+    },
+    {
+      "type": "opportunity",
+      "title": "Craft artists: Vulture Culture exhibition call closes January 1",
+      "summary": "Alberta Craft wants work made with bone, hide, taxidermy and other natural remnants for a feature show in Edmonton (March to July 2027) and Calgary (September to October 2027). Open to Canadian artists; those outside Alberta need a Makers Membership.",
+      "region": "Alberta",
+      "date": "2026-12-22",
+      "deadline": "2027-01-01",
+      "source": "Alberta Craft Council",
+      "url": "https://www.albertacraft.ab.ca/acc-calls-for-entry"
+    },
+    {
+      "type": "opportunity",
+      "title": "Calgary International Film Festival 2027 is taking submissions",
+      "summary": "CIFF now accepts features and shorts for its September 23 to October 3, 2027 edition, with dedicated Alberta, student and youth categories. The early bird deadline is February 25, and later deadlines run to June 3.",
+      "region": "Calgary",
+      "date": "2026-12-22",
+      "deadline": "2027-02-25",
+      "source": "Calgary International Film Festival",
+      "url": "https://filmfreeway.com/CalgaryInternationalFilmFestival"
+    },
+    {
+      "type": "opportunity",
+      "title": "Disabled artists: perform at the (DIS)topia City Late Night Cabaret",
+      "summary": "(DIS)topia City Festival seeks short acts of 10 minutes or less (comedy, music, theatre, drag and more) for a one-night cabaret in the Beltline on May 8, 2027. It is open to local emerging and professional artists who identify as disabled.",
+      "region": "Calgary",
+      "date": "2026-12-22",
+      "deadline": "2027-02-02",
+      "source": "Calgary Arts Development (classifieds)",
+      "url": "https://calgaryartsdevelopment.com/classified-ads/call-for-submissions-late-night-cabaret-distopia-city-2027/"
+    },
     {
       "type": "news",
       "title": "Two holiday shows still on stage at Werklund Centre",
@@ -210,25 +249,6 @@
       "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
     },
     {
-      "type": "opportunity",
-      "title": "Last days: get your event into YYC What's On",
-      "summary": "Have an arts or culture event coming up in Calgary? Send it in by Monday, December 21 to be considered for the YYC What's On calendar and newsletter before the holiday break.",
-      "region": "Calgary",
-      "date": "2026-12-17",
-      "deadline": "2026-12-21",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/news-information/announcements/yyc-whats-on-get-your-submissions-in/"
-    },
-    {
-      "type": "news",
-      "title": "$5 million to keep the Heritage Minutes rolling",
-      "summary": "Ottawa announced the funding for Historica Canada on December 16. It supports the bilingual one-minute films about Canadian history, a series that is now 35 years old.",
-      "region": "Canada",
-      "date": "2026-12-17",
-      "source": "Canadian Heritage",
-      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/12/bringing-canadas-stories-to-life-minister-miller-announces-investment-to-help-canadians-explore-their-history-and-heritage.html"
-    },
-    {
       "type": "residency",
       "title": "Braided Histories: basketry and eco-dyeing at Banff Centre",
       "summary": "A residency for Indigenous artists who work with basketmaking, weaving or eco-dyeing, September 1 to 24, 2027. A scholarship covers tuition, accommodation and meals for participants.",
@@ -257,26 +277,6 @@
       "deadline": "2027-01-15",
       "source": "Canadian Heritage",
       "url": "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
-    },
-    {
-      "type": "opportunity",
-      "title": "Tour the Prairies with Prairie Debut",
-      "summary": "Emerging and established classical and global musicians can apply to tour Alberta, Saskatchewan, Manitoba and Yukon with a full concert program, plus school concerts and workshops.",
-      "region": "Alberta and the Prairies",
-      "date": "2026-12-16",
-      "deadline": "2027-01-29",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/news/apply-tour-prairie-debut"
-    },
-    {
-      "type": "opportunity",
-      "title": "Emerging Artists Unleashed 2027 for Alberta art students",
-      "summary": "The Alberta Society of Artists invites full-time post-secondary visual arts students living in Alberta to show their work. Submitting is free, though artists are not paid.",
-      "region": "Alberta",
-      "date": "2026-12-16",
-      "deadline": "2027-02-15",
-      "source": "Alberta Society of Artists",
-      "url": "https://www.albertasocietyofartists.com/emerging-artists-unleashed-2027-applications/"
     },
     {
       "type": "residency",
