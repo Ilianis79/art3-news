@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-22",
-  "headline": "Vote in the Calgary theatre awards before December 31, craft artists have until January 1, and CIFF opens its 2027 call",
+  "updated": "2026-12-23",
+  "headline": "Banff Centre's portal reopens January 4, the Truth and Reconciliation program gets more time, and a new fiction residency opens",
   "items": [
+    {
+      "type": "news",
+      "title": "Banff Centre applications pause for the holidays until January 4",
+      "summary": "Banff Centre's online application system is closed for its seasonal break from December 22 to January 4. If you are aiming for an early January deadline, such as the VFX and Puppetry intensive on January 6, have your materials ready to submit as soon as the portal reopens.",
+      "region": "Banff, AB",
+      "date": "2026-12-23",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/literary-arts/early-career-writers-fiction-2027"
+    },
+    {
+      "type": "residency",
+      "title": "Early Career Writers of Fiction 2027 at Banff Centre",
+      "summary": "A twelve-day residency in December 2027 for fiction writers who are just starting out, from unpublished to a first book. A Banff Centre scholarship covers about half of the program fee, and Canadian Indigenous applicants can have the full cost covered.",
+      "region": "Banff, AB",
+      "date": "2026-12-23",
+      "deadline": "2027-06-16",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/literary-arts/early-career-writers-fiction-2027"
+    },
+    {
+      "type": "education",
+      "title": "Truth and Reconciliation in the Arts: Accountability and Stewardship",
+      "summary": "A leadership program in Banff, March 14 to 19, 2027, for people leading reconciliation work in arts organizations that are not Indigenous-led. Banff Centre now lists January 26 as the application deadline.",
+      "region": "Banff, AB",
+      "date": "2026-12-23",
+      "deadline": "2027-01-26",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/node/18351"
+    },
     {
       "type": "news",
       "title": "Last call to vote in the 2026 BroadwayWorld Calgary Awards",
@@ -102,16 +131,6 @@
     },
     {
       "type": "education",
-      "title": "Truth and Reconciliation in the Arts: Accountability and Stewardship",
-      "summary": "A leadership program in Banff, March 14 to 19, 2027, for people leading reconciliation work in arts organizations that are not Indigenous-led.",
-      "region": "Banff, AB",
-      "date": "2026-12-21",
-      "deadline": "2027-01-12",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.banffcentre.ca/node/18351"
-    },
-    {
-      "type": "education",
       "title": "Funded MFA at the University of Alberta: $30,000 a year",
       "summary": "The Smartwear Revolution project is looking for a contemporary artist for a two-year funded MFA exploring art, technology, disability and care. The proposed start is September 2027.",
       "region": "Edmonton, AB",
@@ -194,7 +213,6 @@
       "summary": "Calgary Arts Development's 2026 Citizen Engagement Survey finds 39% of Calgarians are deeply immersed in the arts, close to pre-pandemic levels. Price is the main obstacle for 41% of people, and about two-thirds worry that AI will hurt artists' incomes.",
       "region": "Calgary",
       "date": "2026-12-19",
-      "deadline": null,
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/news-information/reports-research/2026-calgary-citizen-engagement-survey-calgary-arts-development/"
     },
@@ -277,26 +295,6 @@
       "deadline": "2027-01-15",
       "source": "Canadian Heritage",
       "url": "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
-    },
-    {
-      "type": "residency",
-      "title": "Creator in Residence at Library and Archives Canada",
-      "summary": "An eight-month residency starting in April 2027 with the national library and archives. Applications close January 13, 2027 at 11:59 p.m. Pacific; check the official page for eligibility.",
-      "region": "Canada",
-      "date": "2026-12-16",
-      "deadline": "2027-01-13",
-      "source": "Library and Archives Canada",
-      "url": "https://www.canada.ca/en/library-archives/corporate/about-us/strategies-initiatives/creator-residence.html"
-    },
-    {
-      "type": "residency",
-      "title": "Embodied Making: performance art residency at Banff Centre",
-      "summary": "Five weeks in Banff, July 5 to August 6, 2027, for visual artists and duos exploring how performance meets images and objects. Includes a private studio and mentorship, and scholarships are available.",
-      "region": "Banff, AB",
-      "date": "2026-12-16",
-      "deadline": "2027-02-17",
-      "source": "Banff Centre for Arts and Creativity",
-      "url": "https://www.affta.ab.ca/news/visual-arts-embodied-making-performance-art-images-and-objects-banff-centre"
     }
   ]
 }
