@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-23",
-  "headline": "Banff Centre's portal reopens January 4, the Truth and Reconciliation program gets more time, and a new fiction residency opens",
+  "updated": "2026-12-24",
+  "headline": "Calgary counts down to 2027 with free fireworks, while January deadlines for artists get closer",
   "items": [
+    {
+      "type": "news",
+      "title": "Calgary rings in 2027 with a free party at Eau Claire Plaza and Prince's Island Park",
+      "summary": "The City of Calgary hosts a free New Year's Eve celebration on December 31 from 7 p.m. to midnight, with live entertainment, skating if the weather allows, a DJ dance party and a kids' countdown at 8 p.m. Fireworks launch from Prince's Island Park at midnight, set to music on CJSW 90.9 FM, and free shuttle buses run from 9 p.m. to 1:30 a.m.",
+      "region": "Calgary",
+      "date": "2026-12-24",
+      "source": "City of Calgary",
+      "url": "https://www.calgary.ca/events/new-years-eve.html"
+    },
     {
       "type": "news",
       "title": "Banff Centre applications pause for the holidays until January 4",
@@ -285,16 +294,6 @@
       "deadline": "2027-01-06",
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
-    },
-    {
-      "type": "opportunity",
-      "title": "Artists, have your say on the new Canada Creative Credit",
-      "summary": "Ottawa is designing a form of tax relief to help artists create, produce and build cultural businesses. All Canadian artists can fill out the online questionnaire, and anyone can send a written submission, until January 15, 2027.",
-      "region": "Canada",
-      "date": "2026-12-16",
-      "deadline": "2027-01-15",
-      "source": "Canadian Heritage",
-      "url": "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
     }
   ]
 }
