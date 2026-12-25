@@ -168,16 +168,6 @@
       "deadline": "2027-02-22"
     },
     {
-      "type": "education",
-      "title": "AFA Summer School Project Funding for youth arts camps",
-      "summary": "Alberta not-for-profits can get support to run residence-based summer arts schools where young people train with professional artists. Funding covers up to 40% of eligible expenses, and the next deadline is October 1, 2027.",
-      "region": "Alberta",
-      "date": "2026-12-20",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/funding/find-funding/summer-school-project-funding",
-      "deadline": "2027-10-01"
-    },
-    {
       "type": "grant",
       "title": "Canada Council for the Arts: Artistic Creation grants",
       "summary": "Project funding for Canadian artists, groups and arts organizations, from first idea to public presentation. Applications are accepted any time before your project starts; check the Canada Council portal for current amounts and conditions.",
@@ -293,6 +283,16 @@
       "deadline": "2027-03-03",
       "source": "Alberta Foundation for the Arts",
       "url": "https://www.affta.ab.ca/news/braided-histories-basketry-and-eco-dyeing-banff-centre"
+    },
+    {
+      "type": "opportunity",
+      "title": "Curators wanted for Calgary public art projects",
+      "summary": "Calgary Arts Development is building a list of emerging to established curators for public art contracts through 2030, paid at a minimum of $60 an hour. The first intake closes January 6, and a second one closes April 7, 2027.",
+      "region": "Calgary",
+      "date": "2026-12-17",
+      "deadline": "2027-01-06",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
     }
   ]
 }
