@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25",
-  "headline": "Chinook Blast is coming back in January, and the first artist deadlines of 2027 are only days away",
+  "updated": "2026-12-26",
+  "headline": "The High Performance Rodeo is coming in January, and the first 2027 deadlines are only days away",
   "items": [
+    {
+      "type": "news",
+      "title": "High Performance Rodeo 2027 brings 28 shows to Calgary from January 15",
+      "summary": "Calgary's winter festival of theatre, music, dance and performance returns January 15 to February 6, 2027. The lineup includes a Ronnie Burkett puppet cabaret, a Calgary Philharmonic concert of Studio Ghibli music and a Rheostatics multimedia show.",
+      "region": "Calgary",
+      "date": "2026-12-26",
+      "source": "One Yellow Rabbit",
+      "url": "https://www.oyr.org/hprodeo/2027"
+    },
+    {
+      "type": "news",
+      "title": "Last days to see Curtis Talwst Santiago at Contemporary Calgary",
+      "summary": "The exhibition worlds, worlds, worlds closes January 3, 2027 in the Flanagan Family Gallery. Tectonic Shifts and Damien Eagle Bear's when you see it continue into the spring.",
+      "region": "Calgary",
+      "date": "2026-12-26",
+      "source": "Contemporary Calgary",
+      "url": "https://www.contemporarycalgary.com/whats-on"
+    },
     {
       "type": "news",
       "title": "Chinook Blast 2027 lights up Eau Claire Plaza from January 29",
@@ -87,15 +105,6 @@
       "deadline": "2027-02-02",
       "source": "Calgary Arts Development (classifieds)",
       "url": "https://calgaryartsdevelopment.com/classified-ads/call-for-submissions-late-night-cabaret-distopia-city-2027/"
-    },
-    {
-      "type": "news",
-      "title": "Two holiday shows still on stage at Werklund Centre",
-      "summary": "Theatre Calgary's A Christmas Carol plays the Max Bell Theatre until December 27, with a relaxed matinee on closing day. Next door at the Martha Cohen Theatre, Alberta Theatre Projects presents The Hobbit until January 3, suggested for ages 7 and up.",
-      "region": "Calgary",
-      "date": "2026-12-21",
-      "source": "Werklund Centre and Theatre Calgary",
-      "url": "https://werklundcentre.ca/whats-on/the-hobbit"
     },
     {
       "type": "residency",
@@ -214,15 +223,6 @@
       "deadline": "2027-05-03",
       "source": "Alberta Foundation for the Arts",
       "url": "https://www.affta.ab.ca/funding/find-funding/artists-and-education-funding"
-    },
-    {
-      "type": "news",
-      "title": "Calgarians are coming back to the arts, but cost is the top barrier",
-      "summary": "Calgary Arts Development's 2026 Citizen Engagement Survey finds 39% of Calgarians are deeply immersed in the arts, close to pre-pandemic levels. Price is the main obstacle for 41% of people, and about two-thirds worry that AI will hurt artists' incomes.",
-      "region": "Calgary",
-      "date": "2026-12-19",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/news-information/reports-research/2026-calgary-citizen-engagement-survey-calgary-arts-development/"
     },
     {
       "type": "grant",
