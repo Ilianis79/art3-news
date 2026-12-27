@@ -87,15 +87,6 @@
       "url": "https://www.banffcentre.ca/node/18351"
     },
     {
-      "type": "news",
-      "title": "Last call to vote in the 2026 BroadwayWorld Calgary Awards",
-      "summary": "Audience voting for the 2026 BroadwayWorld Calgary Awards is open until December 31. StoryBook Theatre's School of Rock leads the Best Musical race so far, with Theatre Calgary's Come From Away also in the running.",
-      "region": "Calgary",
-      "date": "2026-12-22",
-      "source": "BroadwayWorld",
-      "url": "https://www.broadwayworld.com/calgary/article/Final-Weeks-To-Vote-For-The-2026-BroadwayWorld-Calgary-Awards-SCHOOL-OF-ROCK-Leads-Best-Musical-20261221"
-    },
-    {
       "type": "opportunity",
       "title": "Craft artists: Vulture Culture exhibition call closes January 1",
       "summary": "Alberta Craft wants work made with bone, hide, taxidermy and other natural remnants for a feature show in Edmonton (March to July 2027) and Calgary (September to October 2027). Open to Canadian artists; those outside Alberta need a Makers Membership.",
@@ -292,6 +283,16 @@
       "deadline": "2027-01-22",
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
+    },
+    {
+      "type": "opportunity",
+      "title": "Curators wanted for Calgary public art projects",
+      "summary": "Calgary Arts Development is building a list of emerging to established curators for public art contracts through 2030, paid at a minimum of $60 an hour. The first intake closes January 6, and a second one closes April 7, 2027.",
+      "region": "Calgary",
+      "date": "2026-12-17",
+      "deadline": "2027-01-06",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
     }
   ]
 }
