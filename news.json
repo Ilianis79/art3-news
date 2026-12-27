@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-26",
-  "headline": "The High Performance Rodeo is coming in January, and the first 2027 deadlines are only days away",
+  "updated": "2026-12-27",
+  "headline": "Six days left in 2026: the first deadlines of the new year are already here",
   "items": [
+    {
+      "type": "opportunity",
+      "title": "Artists: share your input on the proposed Canada Creative Credit",
+      "summary": "Canadian Heritage is asking artists to help shape a proposed new tax measure for artists through a national online questionnaire, the Canadian Artists Economic Survey. It is open to artists across Canada until January 15, 2027.",
+      "region": "Canada",
+      "date": "2026-12-27",
+      "deadline": "2027-01-15",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/news-information/announcements/artist-input-wanted-for-proposed-canada-creative-credit/"
+    },
+    {
+      "type": "news",
+      "title": "Calgary funders bring home ideas from a national arts funders gathering",
+      "summary": "Leaders from Calgary Arts Development, Calgary Foundation and the Rozsa Foundation reflect on a gathering of about 50 Canadian arts funders hosted by the Canada Council in Ottawa. Their takeaways: more collaboration between funders, relationship-based granting and stronger support for organizational capacity.",
+      "region": "Calgary",
+      "date": "2026-12-27",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/news-information/blog/lets-get-together-and-strategize-for-the-future/"
+    },
     {
       "type": "news",
       "title": "High Performance Rodeo 2027 brings 28 shows to Calgary from January 15",
@@ -273,26 +292,6 @@
       "deadline": "2027-01-22",
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
-    },
-    {
-      "type": "residency",
-      "title": "Braided Histories: basketry and eco-dyeing at Banff Centre",
-      "summary": "A residency for Indigenous artists who work with basketmaking, weaving or eco-dyeing, September 1 to 24, 2027. A scholarship covers tuition, accommodation and meals for participants.",
-      "region": "Banff, AB",
-      "date": "2026-12-17",
-      "deadline": "2027-03-03",
-      "source": "Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/news/braided-histories-basketry-and-eco-dyeing-banff-centre"
-    },
-    {
-      "type": "opportunity",
-      "title": "Curators wanted for Calgary public art projects",
-      "summary": "Calgary Arts Development is building a list of emerging to established curators for public art contracts through 2030, paid at a minimum of $60 an hour. The first intake closes January 6, and a second one closes April 7, 2027.",
-      "region": "Calgary",
-      "date": "2026-12-17",
-      "deadline": "2027-01-06",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
     }
   ]
 }
