@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-29",
-  "headline": "New year, new stage: Sled Island wants Calgary bands by January 8, plus five more calls closing before January 11",
+  "updated": "2026-12-30",
+  "headline": "Last call of 2026: Edmonton Arts Prizes offer $15,000, Sled Island wants bands by January 8, and Calgary funders rethink arts funding",
   "items": [
+    {
+      "type": "opportunity",
+      "title": "Edmonton Arts Prizes 2027: $15,000 for visual arts, film and music",
+      "summary": "Edmonton Arts Council is accepting nominations for its visual arts, film and music prizes, each with a $15,000 top prize and two $5,000 runner-up awards. Artists must be 18 or older and live in the greater Edmonton region. Submissions close January 18, 2027.",
+      "region": "Edmonton",
+      "date": "2026-12-30",
+      "deadline": "2027-01-18",
+      "source": "Edmonton Arts Council",
+      "url": "https://www.edmontonarts.ca/about/projects/edmonton-arts-prizes"
+    },
+    {
+      "type": "news",
+      "title": "Calgary arts funders share takeaways from a national funders gathering",
+      "summary": "Leaders of Calgary Arts Development, Calgary Foundation and the Rozsa Foundation reflect on a Canada Council meeting of about 50 arts funders in Ottawa. Most attendees favoured rethinking how arts funding works, and ideas included funders passing applications to better suited programs. Calgary Arts Development plans more local consultation.",
+      "region": "Calgary",
+      "date": "2026-12-30",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/news-information/blog/lets-get-together-and-strategize-for-the-future/"
+    },
     {
       "type": "opportunity",
       "title": "Calgary musicians and bands: Sled Island 2027 applications close January 8",
@@ -39,15 +58,6 @@
       "date": "2026-12-26",
       "source": "One Yellow Rabbit",
       "url": "https://www.oyr.org/hprodeo/2027"
-    },
-    {
-      "type": "news",
-      "title": "Last days to see Curtis Talwst Santiago at Contemporary Calgary",
-      "summary": "The exhibition worlds, worlds, worlds closes January 3, 2027 in the Flanagan Family Gallery. Tectonic Shifts and Damien Eagle Bear's when you see it continue into the spring.",
-      "region": "Calgary",
-      "date": "2026-12-26",
-      "source": "Contemporary Calgary",
-      "url": "https://www.contemporarycalgary.com/whats-on"
     },
     {
       "type": "news",
@@ -284,16 +294,6 @@
       "deadline": "2027-01-22",
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
-    },
-    {
-      "type": "opportunity",
-      "title": "Curators wanted for Calgary public art projects",
-      "summary": "Calgary Arts Development is building a list of emerging to established curators for public art contracts through 2030, paid at a minimum of $60 an hour. The first intake closes January 6, and a second one closes April 7, 2027.",
-      "region": "Calgary",
-      "date": "2026-12-17",
-      "deadline": "2027-01-06",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
     }
   ]
 }
