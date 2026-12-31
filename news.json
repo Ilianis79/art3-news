@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-30",
-  "headline": "Last call of 2026: Edmonton Arts Prizes offer $15,000, Sled Island wants bands by January 8, and Calgary funders rethink arts funding",
+  "updated": "2026-12-31",
+  "headline": "New Year's Eve picks: pitch Nextfest by January 21, write for Dear Body by January 12, and catch Banff's January deadlines",
   "items": [
+    {
+      "type": "news",
+      "title": "CKUA's year-end arts week spotlights Calgary voices and Indigenous creators",
+      "summary": "CKUA's arts features this week revisit the Calgary vocal ensemble Revv52 and its Diamond Gala, the VinylCentric gallery and archive of music memorabilia, and Cree Two-Spirit filmmaker Tyra Delver's short film on bannock and identity. On January 1, Ishkode Records marks five years with co-founder Amanda Rheaume.",
+      "region": "Alberta",
+      "date": "2026-12-31",
+      "source": "CKUA Radio Network",
+      "url": "https://ckua.com/listen/arts-culture-december-28-2026-january-1-2027/"
+    },
+    {
+      "type": "opportunity",
+      "title": "Emerging theatre creators: pitch a show for Nextfest 2027 in Edmonton",
+      "summary": "Nextfest is looking for projects from Canadian playwrights and theatre makers in the first ten years of their careers. Selected shows get a festival venue, technical support, publicity, mentorship and a small fee. Submissions close January 21, 2027.",
+      "region": "Alberta",
+      "date": "2026-12-31",
+      "deadline": "2027-01-21",
+      "source": "Theatre Alberta / Nextfest Arts Company",
+      "url": "https://www.theatrealberta.com/2026/12/04/call-for-submissions-edmonton-theatre-projects-for-nextfest-2027-the-nextfest-arts-company/"
+    },
+    {
+      "type": "opportunity",
+      "title": "Writers: send a letter to the Dear Body anthology by January 12",
+      "summary": "Unleash Press invites letters in poetry or prose about womanhood and personhood across identities for a cross-border anthology, shared by the Alberta Foundation for the Arts. Submissions close January 12, 2027 at 5 pm.",
+      "region": "Canada",
+      "date": "2026-12-31",
+      "deadline": "2027-01-12",
+      "source": "Alberta Foundation for the Arts",
+      "url": "https://www.affta.ab.ca/news/call-anthology-submissions-dear-body"
+    },
     {
       "type": "opportunity",
       "title": "Edmonton Arts Prizes 2027: $15,000 for visual arts, film and music",
@@ -96,16 +125,6 @@
       "deadline": "2027-01-26",
       "source": "Banff Centre for Arts and Creativity",
       "url": "https://www.banffcentre.ca/node/18351"
-    },
-    {
-      "type": "opportunity",
-      "title": "Craft artists: Vulture Culture exhibition call closes January 1",
-      "summary": "Alberta Craft wants work made with bone, hide, taxidermy and other natural remnants for a feature show in Edmonton (March to July 2027) and Calgary (September to October 2027). Open to Canadian artists; those outside Alberta need a Makers Membership.",
-      "region": "Alberta",
-      "date": "2026-12-22",
-      "deadline": "2027-01-01",
-      "source": "Alberta Craft Council",
-      "url": "https://www.albertacraft.ab.ca/acc-calls-for-entry"
     },
     {
       "type": "opportunity",
@@ -268,16 +287,6 @@
     },
     {
       "type": "opportunity",
-      "title": "CIBC C2 Art Program 2027: $25,000 and a solo show in Toronto",
-      "summary": "Canadian artists with 2 to 10 years of professional practice can apply to CIBC's C2 Create and Curate program. Two artists will each receive $25,000 to make new work and a solo exhibition at CIBC Square in Toronto, with travel to the opening covered.",
-      "region": "National",
-      "date": "2026-12-18",
-      "deadline": "2027-01-10",
-      "source": "CIBC",
-      "url": "https://www.cibc.com/en/about-cibc/create-and-curate/apply.html"
-    },
-    {
-      "type": "opportunity",
       "title": "Treaty 7 artists: create a new public artwork for The Confluence",
       "summary": "The Confluence in Calgary is inviting Indigenous Treaty 7 artists and creative teams to respond to its Mountie on Horseback statue, marking 150 years of Treaty 7. Ideas can range from sculpture and land art to light projection, as long as the statue itself is not touched.",
       "region": "Calgary",
@@ -285,16 +294,6 @@
       "deadline": "2027-01-22",
       "source": "Calgary Arts Development",
       "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
-    },
-    {
-      "type": "opportunity",
-      "title": "Curators wanted for Calgary public art projects",
-      "summary": "Calgary Arts Development is building a list of emerging to established curators for public art contracts through 2030, paid at a minimum of $60 an hour. The first intake closes January 6, and a second one closes April 7, 2027.",
-      "region": "Calgary",
-      "date": "2026-12-17",
-      "deadline": "2027-01-06",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
     }
   ]
 }
