@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-31",
-  "headline": "New Year's Eve picks: pitch Nextfest by January 21, write for Dear Body by January 12, and catch Banff's January deadlines",
+  "updated": "2027-01-01",
+  "headline": "Happy 2027! Curators, apply by January 6, grab early festival passes, and plan your winter deadlines",
   "items": [
+    {
+      "type": "news",
+      "title": "Calgary's 2027 festival calendar is out, and some passes are cheaper right now",
+      "summary": "Calgary Citizen has gathered the 2027 dates for the city's big festivals, from Calgary Expo in April to Sled Island in June, Folk Fest in July and GlobalFest in August. Several festivals are selling discounted early passes, including Calgary Folk Music Festival until January 4 and Calgary Expo until January 14.",
+      "region": "Calgary",
+      "date": "2027-01-01",
+      "source": "Calgary Citizen",
+      "url": "https://calgarycitizen.com/p/calgary-festivals-2027-dates"
+    },
+    {
+      "type": "opportunity",
+      "title": "Curators: join Calgary's public art roster for 2027 to 2030",
+      "summary": "Calgary Arts Development is looking for curators at every career stage to lead public art projects from 2027 to 2030, with a flat project fee of at least $60 per hour. Send a CV and letter of interest; the first intake closes January 6, 2027 and the second April 7, 2027.",
+      "region": "Calgary",
+      "date": "2027-01-01",
+      "deadline": "2027-01-06",
+      "source": "Calgary Arts Development",
+      "url": "https://calgaryartsdevelopment.com/public-art/opportunities/all/standing-offer-public-art-curators-nov-2026/"
+    },
     {
       "type": "news",
       "title": "CKUA's year-end arts week spotlights Calgary voices and Indigenous creators",
@@ -96,15 +115,6 @@
       "date": "2026-12-25",
       "source": "Tourism Calgary",
       "url": "https://www.visitcalgary.com/chinook-blast"
-    },
-    {
-      "type": "news",
-      "title": "Calgary rings in 2027 with a free party at Eau Claire Plaza and Prince's Island Park",
-      "summary": "The City of Calgary hosts a free New Year's Eve celebration on December 31 from 7 p.m. to midnight, with live entertainment, skating if the weather allows, a DJ dance party and a kids' countdown at 8 p.m. Fireworks launch from Prince's Island Park at midnight, set to music on CJSW 90.9 FM, and free shuttle buses run from 9 p.m. to 1:30 a.m.",
-      "region": "Calgary",
-      "date": "2026-12-24",
-      "source": "City of Calgary",
-      "url": "https://www.calgary.ca/events/new-years-eve.html"
     },
     {
       "type": "residency",
@@ -284,16 +294,6 @@
       "deadline": "2027-03-02",
       "source": "Banff Centre via Alberta Foundation for the Arts",
       "url": "https://www.affta.ab.ca/news/financial-sustainability-arts-and-culture-leaders-banff-centre"
-    },
-    {
-      "type": "opportunity",
-      "title": "Treaty 7 artists: create a new public artwork for The Confluence",
-      "summary": "The Confluence in Calgary is inviting Indigenous Treaty 7 artists and creative teams to respond to its Mountie on Horseback statue, marking 150 years of Treaty 7. Ideas can range from sculpture and land art to light projection, as long as the statue itself is not touched.",
-      "region": "Calgary",
-      "date": "2026-12-17",
-      "deadline": "2027-01-22",
-      "source": "Calgary Arts Development",
-      "url": "https://calgaryartsdevelopment.com/classified-ads/outdoor-public-art-development-artist-response-the-confluence-2026/"
     }
   ]
 }
