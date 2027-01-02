@@ -1,7 +1,26 @@
 {
-  "updated": "2027-01-01",
-  "headline": "Happy 2027! Curators, apply by January 6, grab early festival passes, and plan your winter deadlines",
+  "updated": "2027-01-02",
+  "headline": "Calgary's 2026 arts year in review, a new Banff performance residency, and curator calls closing January 6",
   "items": [
+    {
+      "type": "news",
+      "title": "Calgary Herald looks back: the Calgary arts stories that shaped 2026",
+      "summary": "A year-end review of Calgary's arts scene highlights a busy year for film and TV shoots in southern Alberta, new leaders such as poet laureate Clara A.B. Joseph and Glenbow CEO Melanie Kjorlien, and a Siminovitch Prize for the Old Trout Puppet Workshop. It also notes that Country Thunder will not return in 2027.",
+      "region": "Calgary",
+      "date": "2027-01-02",
+      "source": "Calgary Herald",
+      "url": "https://ca.news.yahoo.com/end-films-fine-arts-awards-120700493.html"
+    },
+    {
+      "type": "residency",
+      "title": "Embodied Making: a five-week performance art residency at Banff Centre",
+      "summary": "Visual artists at any career stage, solo or as a duo, can spend July 5 to August 6, 2027 in Banff exploring performance, images and objects. A Banff Centre scholarship covers part of the fee, and Canadian Indigenous artists receive full tuition, room and meals. Apply by February 17, 2027.",
+      "region": "Alberta",
+      "date": "2027-01-02",
+      "deadline": "2027-02-17",
+      "source": "Banff Centre for Arts and Creativity",
+      "url": "https://www.banffcentre.ca/programs/visual-arts/visual-arts-embodied-making-performance-art-images-and-objects"
+    },
     {
       "type": "news",
       "title": "Calgary's 2027 festival calendar is out, and some passes are cheaper right now",
@@ -106,15 +125,6 @@
       "date": "2026-12-26",
       "source": "One Yellow Rabbit",
       "url": "https://www.oyr.org/hprodeo/2027"
-    },
-    {
-      "type": "news",
-      "title": "Chinook Blast 2027 lights up Eau Claire Plaza from January 29",
-      "summary": "Calgary's free winter festival returns January 29 to February 15, 2027, mostly on weekends, at Eau Claire Plaza and the Chinese Cultural Centre. Expect light and art installations, live shows, night markets and lagoon skating, with partner festivals like the High Performance Rodeo and Block Heater around it.",
-      "region": "Calgary",
-      "date": "2026-12-25",
-      "source": "Tourism Calgary",
-      "url": "https://www.visitcalgary.com/chinook-blast"
     },
     {
       "type": "residency",
@@ -274,16 +284,6 @@
       "deadline": "2027-03-03",
       "source": "City of Calgary",
       "url": "https://www.calgary.ca/arts-culture/microgrant.html"
-    },
-    {
-      "type": "residency",
-      "title": "Comics and Graphic Novels Residency 2027 at Banff Centre",
-      "summary": "A 12-day residency in Banff, July 26 to August 6, 2027, for cartoonists, graphic novelists and writer-illustrator teams working on a specific project. Each artist gets a private studio and weekly mentoring, and scholarships are available.",
-      "region": "Alberta",
-      "date": "2026-12-19",
-      "deadline": "2027-03-03",
-      "source": "Banff Centre via Alberta Foundation for the Arts",
-      "url": "https://www.affta.ab.ca/news/comics-and-graphic-novels-2027-banff-centre"
     },
     {
       "type": "education",
